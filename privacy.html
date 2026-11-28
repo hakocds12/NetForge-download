@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HakoNet Privacy Policy</title>
+<meta name="author" content="Abdelhak Ait Yahia">
+<meta name="description" content="Privacy policy for HakoNet, a free desktop tool for network engineers: TFTP server and client, DHCP server, Syslog server, and SSH / Telnet / Serial terminal in one modern window.">
+<link rel="icon" href="assets/hakonet.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b1120; --panel: #111a2e; --panel-2: #16213a; --border: #22304d;
+    --text: #e6ebf5; --muted: #94a3b8; --accent: #2563eb; --accent-2: #3b82f6; --ok: #10b981;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: var(--accent-2); text-decoration: none; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); }
+  .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  nav .links a { color: var(--muted); margin-left: 22px; font-size: 14px; }
+  nav .links a:hover { color: var(--text); }
+  header { text-align: center; padding: 56px 0 28px; }
+  h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 16px; }
+  h1 span { background: linear-gradient(90deg, #60a5fa, #2563eb); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0 auto 30px; }
+  .cta { display: inline-flex; align-items: center; gap: 10px; background: var(--accent); color: #fff; font-weight: 600;
+         padding: 14px 26px; border-radius: 10px; font-size: 16px; box-shadow: 0 8px 24px -8px rgba(37,99,235,.7); }
+  .cta:hover { background: var(--accent-2); }
+  .cta svg { width: 20px; height: 20px; }
+  .sub { margin-top: 12px; color: var(--muted); font-size: 13px; }
+  .sub a { color: var(--muted); text-decoration: underline; }
+  .shot { margin: 40px auto 0; border-radius: 14px; border: 1px solid var(--border); overflow: hidden;
+          box-shadow: 0 30px 80px -30px rgba(0,0,0,.8); }
+  .shot img { display: block; width: 100%; height: auto; }
+  section { padding: 72px 0 0; }
+  h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 8px; text-align: center; }
+  .section-lead { color: var(--muted); text-align: center; margin: 0 0 36px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+  .ico { width: 34px; height: 34px; border-radius: 9px; background: rgba(37,99,235,.15); color: #60a5fa;
+         display: grid; place-items: center; margin-bottom: 12px; font-size: 17px; }
+  .dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .dl .card { display: flex; flex-direction: column; gap: 10px; }
+  .dl a.btn { display: block; text-align: center; padding: 10px; border-radius: 8px; border: 1px solid var(--border);
+              background: var(--panel-2); color: var(--text); font-weight: 500; font-size: 14px; }
+  .dl a.btn:hover { border-color: var(--accent); }
+  .dl a.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; max-width: 720px; margin: 0 auto; }
+  .steps li { counter-increment: s; position: relative; padding: 0 0 18px 46px; color: var(--muted); }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%;
+                      background: var(--panel-2); border: 1px solid var(--border); display: grid; place-items: center; color: var(--text); font-weight: 600; font-size: 14px; }
+  .steps b { color: var(--text); }
+  .note { max-width: 720px; margin: 8px auto 0; background: var(--panel); border: 1px solid var(--border); border-left: 3px solid #f59e0b;
+          border-radius: 10px; padding: 14px 16px; color: var(--muted); font-size: 14px; }
+  footer { margin-top: 80px; padding: 28px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; text-align: center; }
+  @media (max-width: 640px) { nav .links { display: none; } header { padding-top: 28px; } }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 0 0; }
+  main h1 { font-size: 36px; text-align: left; }
+  main h2 { font-size: 20px; text-align: left; margin: 32px 0 8px; }
+  main p, main li { color: var(--muted); }
+  main b { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="assets/hakonet.svg" alt="">HakoNet</a>
+    <div class="links"><a href="./#features">Features</a><a href="./#download">Download</a></div>
+  </nav>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: November 28, 2026</p>
+    <p><b>HakoNet does not collect, send or sell any personal data.</b> It has no accounts, no ads, no analytics and no telemetry.</p>
+
+    <h2>What stays on your computer</h2>
+    <p>HakoNet saves the following only on your own computer, so the app can work:</p>
+    <ul>
+      <li>Your settings, saved sessions, command history and SSH host keys, in a local database in your user profile.</li>
+      <li>Passwords you choose to save, in your operating system's credential store (Windows Credential Manager, macOS Keychain or Linux Secret Service) or, where that isn't available, in an encrypted file.</li>
+      <li>Logs, syslog messages, DHCP leases, TFTP transfer history and session recordings that you create.</li>
+    </ul>
+    <p>You can delete this data at any time from inside the app, or by uninstalling HakoNet and removing its data folder.</p>
+
+    <h2>Network connections</h2>
+    <p>HakoNet only connects to the devices and addresses you choose (for example an SSH session or a TFTP transfer), and its TFTP, DHCP and Syslog servers only answer devices on your network while you run them. The app does not contact the author or any other online service.</p>
+
+    <h2>This website</h2>
+    <p>This site is hosted on GitHub Pages. To show the latest download links, your browser asks GitHub's public API for the newest release, and the page loads fonts from Google Fonts. Those services may log your IP address under their own privacy policies. This site sets no cookies of its own.</p>
+
+    <h2>Children</h2>
+    <p>HakoNet is a tool for network professionals and is not directed at children. It collects no data from anyone.</p>
+
+    <h2>Changes and contact</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new date. Questions? <a href="https://github.com/hakocds12/NetForge-download/issues">Open an issue on GitHub</a>.</p>
+  </main>
+
+  <footer>HakoNet © 2026 Abdelhak Ait Yahia. All rights reserved. · <a href="./">Home</a> · <a href="LICENSE.txt">License</a></footer>
+</div>
+</body>
+</html>
